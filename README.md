@@ -1,8 +1,17 @@
 # HyperGO 拓展包
 
-[HyperGO](https://github.com/EggFine/HyperGO) 的 Alive 壁纸会用到这些素材。它们体积较大，所以没有放进 HyperGO，用到时才下载。
+[HyperGO](https://github.com/EggFine/HyperGO) 的 Flyme 专题和 Alive 壁纸会用到这些素材。它们没有放进 HyperGO，用到时才下载。
 
-一般不用来这里：在 HyperGO 的 Alive 壁纸页面点一下就会自动下载。如果手机连不上 GitHub，可以从 [Releases](https://github.com/EggFine/HyperGO-Extras/releases) 下载文件，再到同一个页面从文件导入。
+一般不用来这里：在 HyperGO 里点一下就会自动下载。如果手机连不上 GitHub，可以从 [Releases](https://github.com/EggFine/HyperGO-Extras/releases) 下载文件，再在 HyperGO 里提示下载的地方从文件导入。
+
+**[Flyme 专题](https://github.com/EggFine/HyperGO-Extras/releases/tag/flyme-1)**
+
+| 文件 | 用途 | 大小 |
+| --- | --- | --- |
+| `flyme_sounds.zip` | 历代 Flyme 的默认铃声和系统音效 | 2 MB |
+| `flyme_icons.zip` | 历代 Flyme 的应用图标 | 7 MB |
+
+**[Alive 壁纸](https://github.com/EggFine/HyperGO-Extras/releases/tag/alive-1)**
 
 | 文件 | 用途 | 大小 |
 | --- | --- | --- |
@@ -15,4 +24,4 @@
 
 ## 版权
 
-这些素材来自魅族 Flyme，版权归魅族所有，不适用 HyperGO 的 GPL 许可证。权利人如有异议，请在 Issues 里提出。
+这些素材来自魅族 Flyme，版权归魅族和各自的权利人所有，不适用 HyperGO 的 GPL 许可证。权利人如有异议，请在 Issues 里提出。
