@@ -11,6 +11,12 @@
 | `flyme_sounds.zip` | 历代 Flyme 的默认铃声和系统音效 | 2 MB |
 | `flyme_icons.zip` | 历代 Flyme 的应用图标 | 7 MB |
 
+**[Flyme 铃声](https://github.com/EggFine/HyperGO-Extras/releases/tag/rings-1)**
+
+| 文件 | 用途 | 大小 |
+| --- | --- | --- |
+| `flyme_rings.zip` | 43 首来电铃声和它们的振动 | 12 MB |
+
 **[Alive 壁纸](https://github.com/EggFine/HyperGO-Extras/releases/tag/alive-1)**
 
 | 文件 | 用途 | 大小 |
