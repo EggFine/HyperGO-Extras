@@ -23,6 +23,12 @@
 | --- | --- | --- |
 | `flyme_panel.zip` | 磁贴图标和它们的动画，以及顶栏时间和日期用到的字 | 1.4 MB |
 
+**[Flyme 通知图标](https://github.com/EggFine/HyperGO-Extras/releases/tag/glyphs-1)**
+
+| 文件 | 用途 | 大小 |
+| --- | --- | --- |
+| `flyme_glyphs.zip` | 状态栏里的单色通知图标，适用于 246 个应用 | 0.2 MB |
+
 **[Alive 壁纸](https://github.com/EggFine/HyperGO-Extras/releases/tag/alive-1)**
 
 | 文件 | 用途 | 大小 |
