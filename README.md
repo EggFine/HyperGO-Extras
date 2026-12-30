@@ -17,6 +17,12 @@
 | --- | --- | --- |
 | `flyme_rings.zip` | 43 首来电铃声和它们的振动 | 12 MB |
 
+**[Flyme 通知铃声](https://github.com/EggFine/HyperGO-Extras/releases/tag/tones-1)**
+
+| 文件 | 用途 | 大小 |
+| --- | --- | --- |
+| `flyme_tones.zip` | 32 个通知铃声和它们的振动 | 0.8 MB |
+
 **[Flyme 控制中心](https://github.com/EggFine/HyperGO-Extras/releases/tag/panel-1)**
 
 | 文件 | 用途 | 大小 |
