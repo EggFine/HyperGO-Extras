@@ -17,6 +17,12 @@
 | --- | --- | --- |
 | `flyme_rings.zip` | 43 首来电铃声和它们的振动 | 12 MB |
 
+**[Flyme 控制中心](https://github.com/EggFine/HyperGO-Extras/releases/tag/panel-1)**
+
+| 文件 | 用途 | 大小 |
+| --- | --- | --- |
+| `flyme_panel.zip` | 磁贴图标和它们的动画，以及顶栏时间和日期用到的字 | 1.4 MB |
+
 **[Alive 壁纸](https://github.com/EggFine/HyperGO-Extras/releases/tag/alive-1)**
 
 | 文件 | 用途 | 大小 |
